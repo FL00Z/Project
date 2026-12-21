@@ -1,0 +1,117 @@
+Tab,Category,Status,Name,Respondents
+Technology,Programming languages,Current usage,JavaScript,37492
+Technology,Programming languages,Current usage,HTML/CSS,31816
+Technology,Programming languages,Current usage,Python,30719
+Technology,Programming languages,Current usage,SQL,30682
+Technology,Programming languages,Current usage,TypeScript,23150
+Technology,Programming languages,Current usage,Bash/Shell (all shells),20412
+Technology,Programming languages,Current usage,Java,18239
+Technology,Programming languages,Current usage,C#,16318
+Technology,Programming languages,Current usage,C++,13827
+Technology,Programming languages,Current usage,C,12184
+Technology,Programming languages,Future interest,Python,25047
+Technology,Programming languages,Future interest,JavaScript,23774
+Technology,Programming languages,Future interest,SQL,22400
+Technology,Programming languages,Future interest,HTML/CSS,20721
+Technology,Programming languages,Future interest,TypeScript,20239
+Technology,Programming languages,Future interest,Rust,17232
+Technology,Programming languages,Future interest,Go,13837
+Technology,Programming languages,Future interest,Bash/Shell (all shells),13744
+Technology,Programming languages,Future interest,C#,12921
+Technology,Programming languages,Future interest,C++,10873
+Technology,Databases,Current usage,PostgreSQL,25536
+Technology,Databases,Current usage,MySQL,21099
+Technology,Databases,Current usage,SQLite,17365
+Technology,Databases,Current usage,Microsoft SQL Server,13275
+Technology,Databases,Current usage,MongoDB,13007
+Technology,Databases,Current usage,Redis,10463
+Technology,Databases,Current usage,MariaDB,8991
+Technology,Databases,Current usage,Elasticsearch,6533
+Technology,Databases,Current usage,Oracle,5273
+Technology,Databases,Current usage,Dynamodb,4138
+Technology,Databases,Future interest,PostgreSQL,24005
+Technology,Databases,Future interest,SQLite,13489
+Technology,Databases,Future interest,MySQL,12269
+Technology,Databases,Future interest,MongoDB,10982
+Technology,Databases,Future interest,Redis,10847
+Technology,Databases,Future interest,Microsoft SQL Server,7905
+Technology,Databases,Future interest,Elasticsearch,6246
+Technology,Databases,Future interest,MariaDB,5947
+Technology,Databases,Future interest,Dynamodb,3503
+Technology,Databases,Future interest,Supabase,2930
+Technology,Platforms,Current usage,Amazon Web Services (AWS),22191
+Technology,Platforms,Current usage,Microsoft Azure,12850
+Technology,Platforms,Current usage,Google Cloud,11605
+Technology,Platforms,Current usage,Cloudflare,6974
+Technology,Platforms,Current usage,Firebase,6443
+Technology,Platforms,Current usage,Vercel,5491
+Technology,Platforms,Current usage,Digital Ocean,5409
+Technology,Platforms,Current usage,Heroku,3798
+Technology,Platforms,Current usage,Netlify,3238
+Technology,Platforms,Current usage,VMware,3043
+Technology,Platforms,Future interest,Amazon Web Services (AWS),18040
+Technology,Platforms,Future interest,Microsoft Azure,10304
+Technology,Platforms,Future interest,Google Cloud,9772
+Technology,Platforms,Future interest,Cloudflare,6881
+Technology,Platforms,Future interest,Firebase,4952
+Technology,Platforms,Future interest,Vercel,4614
+Technology,Platforms,Future interest,Digital Ocean,4507
+Technology,Platforms,Future interest,Hetzner,2460
+Technology,Platforms,Future interest,Supabase,2287
+Technology,Platforms,Future interest,Netlify,2217
+Technology,Web frameworks,Current usage,Node.js,19772
+Technology,Web frameworks,Current usage,React,19167
+Technology,Web frameworks,Current usage,jQuery,10381
+Technology,Web frameworks,Current usage,Next.js,8681
+Technology,Web frameworks,Current usage,Express,8614
+Technology,Web frameworks,Current usage,Angular,8306
+Technology,Web frameworks,Current usage,ASP.NET CORE,8187
+Technology,Web frameworks,Current usage,Vue.js,7483
+Technology,Web frameworks,Current usage,ASP.NET,6265
+Technology,Web frameworks,Current usage,Flask,6245
+Technology,Web frameworks,Future interest,React,15404
+Technology,Web frameworks,Future interest,Node.js,14735
+Technology,Web frameworks,Future interest,Next.js,8507
+Technology,Web frameworks,Future interest,Vue.js,7604
+Technology,Web frameworks,Future interest,ASP.NET CORE,6905
+Technology,Web frameworks,Future interest,Angular,6364
+Technology,Web frameworks,Future interest,Express,5616
+Technology,Web frameworks,Future interest,Svelte,5374
+Technology,Web frameworks,Future interest,Spring Boot,5068
+Technology,Web frameworks,Future interest,Django,4973
+Demographics,Age,Respondents,Under 18 years old,2568
+Demographics,Age,Respondents,18-24 years old,14098
+Demographics,Age,Respondents,25-34 years old,23911
+Demographics,Age,Respondents,35-44 years old,14942
+Demographics,Age,Respondents,45-54 years old,6249
+Demographics,Age,Respondents,55-64 years old,2575
+Demographics,Age,Respondents,65 years or older,772
+Demographics,Age,Respondents,Prefer not to say,322
+Demographics,Country,Respondents,USA,11095
+Demographics,Country,Respondents,Germany,4947
+Demographics,Country,Respondents,India,4231
+Demographics,Country,Respondents,UK,3224
+Demographics,Country,Respondents,Ukraine,2672
+Demographics,Country,Respondents,France,2110
+Demographics,Country,Respondents,Canada,2104
+Demographics,Country,Respondents,Poland,1534
+Demographics,Country,Respondents,Netherlands,1449
+Demographics,Country,Respondents,Brazil,1375
+Demographics,Education level,Respondents,Bachelor’s degree,24942
+Demographics,Education level,Respondents,Master’s degree,15557
+Demographics,Education level,Respondents,Some college/university study without earning a degree,7651
+Demographics,Education level,Respondents,Secondary school,5793
+Demographics,Education level,Respondents,Professional degree,2970
+Demographics,Education level,Respondents,Associate degree,1793
+Demographics,Education level,Respondents,Primary/elementary school,1146
+Demographics,Education level,Respondents,Something else,932
+Demographics,Job role,Respondents,"Developer, full-stack",18260
+Demographics,Job role,Respondents,"Developer, back-end",9928
+Demographics,Job role,Respondents,Student,5102
+Demographics,Job role,Respondents,"Developer, front-end",3349
+Demographics,Job role,Respondents,"Developer, desktop or enterprise applications",2493
+Demographics,Job role,Respondents,Other (please specify):,2458
+Demographics,Job role,Respondents,"Developer, mobile",2021
+Demographics,Job role,Respondents,"Developer, embedded applications or devices",1623
+Demographics,Job role,Respondents,Engineering manager,1275
+Demographics,Job role,Respondents,Academic researcher,1238

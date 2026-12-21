@@ -1,0 +1,41 @@
+Table,Name,Respondents
+LanguageHaveWorkedWith,JavaScript,37492
+LanguageHaveWorkedWith,HTML/CSS,31816
+LanguageHaveWorkedWith,Python,30719
+LanguageHaveWorkedWith,SQL,30682
+LanguageHaveWorkedWith,TypeScript,23150
+LanguageHaveWorkedWith,Bash/Shell (all shells),20412
+LanguageHaveWorkedWith,Java,18239
+LanguageHaveWorkedWith,C#,16318
+LanguageHaveWorkedWith,C++,13827
+LanguageHaveWorkedWith,C,12184
+LanguageWantToWorkWith,Python,25047
+LanguageWantToWorkWith,JavaScript,23774
+LanguageWantToWorkWith,SQL,22400
+LanguageWantToWorkWith,HTML/CSS,20721
+LanguageWantToWorkWith,TypeScript,20239
+LanguageWantToWorkWith,Rust,17232
+LanguageWantToWorkWith,Go,13837
+LanguageWantToWorkWith,Bash/Shell (all shells),13744
+LanguageWantToWorkWith,C#,12921
+LanguageWantToWorkWith,C++,10873
+DatabaseHaveWorkedWith,PostgreSQL,25536
+DatabaseHaveWorkedWith,MySQL,21099
+DatabaseHaveWorkedWith,SQLite,17365
+DatabaseHaveWorkedWith,Microsoft SQL Server,13275
+DatabaseHaveWorkedWith,MongoDB,13007
+DatabaseHaveWorkedWith,Redis,10463
+DatabaseHaveWorkedWith,MariaDB,8991
+DatabaseHaveWorkedWith,Elasticsearch,6533
+DatabaseHaveWorkedWith,Oracle,5273
+DatabaseHaveWorkedWith,Dynamodb,4138
+DatabaseWantToWorkWith,PostgreSQL,24005
+DatabaseWantToWorkWith,SQLite,13489
+DatabaseWantToWorkWith,MySQL,12269
+DatabaseWantToWorkWith,MongoDB,10982
+DatabaseWantToWorkWith,Redis,10847
+DatabaseWantToWorkWith,Microsoft SQL Server,7905
+DatabaseWantToWorkWith,Elasticsearch,6246
+DatabaseWantToWorkWith,MariaDB,5947
+DatabaseWantToWorkWith,Dynamodb,3503
+DatabaseWantToWorkWith,Supabase,2930

@@ -53,8 +53,3 @@ Some notebooks load datasets or call endpoints hosted by IBM Skills Network, so 
 ## Acknowledgements
 
 The notebooks are based on IBM Skills Network lab material (© IBM Corporation). Check the license notes inside each notebook before reusing them.
-
-## Notes
-
-- Slides 14 to 16 of the presentation summarize the three dashboard tabs. Add your dashboard screenshots to those slides.
-- Replace `[Your Name]` on the title slide before presenting.
